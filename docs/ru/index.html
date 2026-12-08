@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="ru" data-lang="ru" data-page-lang="ru" data-alt-en="../">
 
 <head>
     <meta charset="UTF-8">
@@ -21,6 +21,7 @@
     <link rel="alternate" hreflang="ru" href="https://nikalaichyksiarhei.github.io/LuCent/ru/" />
 
     <link rel="stylesheet" href="../assets/css/style.css">
+    <script src="../assets/js/lang.js"></script>
     <link rel="icon" type="image/png" href="../assets/img/AppIconDark.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -42,21 +43,18 @@
     <div class="hero-bg-glow"></div>
 
     <!-- Header -->
-    <header>
-        <div class="container">
-            <a href="./" class="logo">
-                <img src="../assets/img/AppIconDark.png" alt="LuCent App Icon" class="logo-icon">
-                LuCent
+    <header class="site-header">
+        <div class="nav-inner">
+            <a href="./" class="brand">
+                <img src="../assets/img/AppIconDark.png" alt="LuCent App Icon">
+                <span>LuCent</span>
             </a>
-            <nav>
-                <ul>
-                    <li><a href="#features">Возможности</a></li>
-                    <li><a href="contact/">Контакты</a></li>
-                    <li><a href="../" class="lang-switch">EN</a></li>
-                    <li><a href="https://apps.apple.com/app/id6756549886" class="btn btn-primary"
-                            style="padding: 8px 16px; font-size: 0.9rem;" target="_blank">Скачать</a>
-                    </li>
-                </ul>
+            <nav class="nav-links" aria-label="Navigation">
+                <a href="./" aria-current="page">Обзор</a>
+                <a href="../privacy/">Приватность</a>
+                <a href="contact/">Поддержка</a>
+                <a href="https://nikalaichyksiarhei.github.io/">Все приложения</a>
+                <button id="langToggle" type="button" class="lang-btn">EN</button>
             </nav>
         </div>
     </header>
@@ -233,6 +231,7 @@
                     <ul>
                         <li><a href="contact/">Свяжитесь с нами</a></li>
                         <li><a href="mailto:nikalaichyksiarhei@gmail.com">nikalaichyksiarhei@gmail.com</a></li>
+                        <li><a href="https://nikalaichyksiarhei.github.io/">Все приложения</a></li>
                     </ul>
                 </div>
             </div>

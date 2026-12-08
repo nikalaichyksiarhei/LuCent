@@ -1,28 +1,42 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-lang="en" data-page-lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Terms of Service - LuCent</title>
     <link rel="stylesheet" href="../assets/css/style.css">
+    <script src="../assets/js/lang.js"></script>
     <link rel="icon" type="image/png" href="../assets/img/AppIconDark.png">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-    <header>
-        <div class="container">
-            <a href="../" class="logo">
-                <img src="../assets/img/AppIconDark.png" alt="LuCent App Icon" class="logo-icon">
-                LuCent
+    <header class="site-header">
+        <div class="nav-inner">
+            <a href="../" class="brand">
+                <img src="../assets/img/AppIconDark.png" alt="LuCent App Icon">
+                <span>LuCent</span>
             </a>
-            <nav>
-                <ul>
-                    <li><a href="../">Home</a></li>
-                    <li><a href="../contact/">Contact</a></li>
-                </ul>
+            <nav class="nav-links" aria-label="Navigation">
+                <a href="../">
+                    <span data-lang-only="en">Overview</span>
+                    <span data-lang-only="ru">Обзор</span>
+                </a>
+                <a href="../privacy/">
+                    <span data-lang-only="en">Privacy</span>
+                    <span data-lang-only="ru">Приватность</span>
+                </a>
+                <a href="../contact/">
+                    <span data-lang-only="en">Support</span>
+                    <span data-lang-only="ru">Поддержка</span>
+                </a>
+                <a href="https://nikalaichyksiarhei.github.io/">
+                    <span data-lang-only="en">All Apps</span>
+                    <span data-lang-only="ru">Все приложения</span>
+                </a>
+                <button id="langToggle" type="button" class="lang-btn">RU</button>
             </nav>
         </div>
     </header>
@@ -106,16 +120,6 @@
         </div>
     </div>
 
-    <footer>
-        <div class="container">
-            <div class="copyright" style="border: none;">
-                &copy; 2026 LuCent. All rights reserved.
-            </div>
-        </div>
-    </footer>
-
-    </div>
-
     <!-- Footer -->
     <footer>
         <div class="container">
@@ -125,29 +129,48 @@
                         <img src="../assets/img/AppIconDark.png" alt="LuCent App Icon" class="logo-icon">
                         LuCent
                     </a>
-                    <p style="color: var(--text-secondary); font-size: 0.9rem;">
+                    <p style="color: var(--text-secondary); font-size: 0.9rem;" data-lang-only="en">
                         Your personal finance companion. Built for privacy, speed, and simplicity.
+                    </p>
+                    <p style="color: var(--text-secondary); font-size: 0.9rem;" data-lang-only="ru">
+                        Ваш помощник в личных финансах. Создан для приватности, скорости и простоты.
                     </p>
                 </div>
 
                 <div class="footer-links">
-                    <h4>Legals</h4>
+                    <h4 data-lang-only="en">Legals</h4>
+                    <h4 data-lang-only="ru">Документы</h4>
                     <ul>
-                        <li><a href="../privacy/">Privacy Policy</a></li>
-                        <li><a href="../terms/">Terms of Service</a></li>
+                        <li>
+                            <a href="../privacy/" data-lang-only="en">Privacy Policy</a>
+                            <a href="../privacy/" data-lang-only="ru">Политика Конфиденциальности</a>
+                        </li>
+                        <li>
+                            <a href="../terms/" data-lang-only="en">Terms of Service</a>
+                            <a href="../terms/" data-lang-only="ru">Условия Использования</a>
+                        </li>
                     </ul>
                 </div>
 
                 <div class="footer-links">
-                    <h4>Support</h4>
+                    <h4 data-lang-only="en">Support</h4>
+                    <h4 data-lang-only="ru">Поддержка</h4>
                     <ul>
-                        <li><a href="../contact/">Contact Us</a></li>
+                        <li>
+                            <a href="../contact/" data-lang-only="en">Contact Us</a>
+                            <a href="../contact/" data-lang-only="ru">Свяжитесь с нами</a>
+                        </li>
                         <li><a href="mailto:nikalaichyksiarhei@gmail.com">nikalaichyksiarhei@gmail.com</a></li>
+                        <li>
+                            <a href="https://nikalaichyksiarhei.github.io/" data-lang-only="en">All Apps</a>
+                            <a href="https://nikalaichyksiarhei.github.io/" data-lang-only="ru">Все приложения</a>
+                        </li>
                     </ul>
                 </div>
             </div>
             <div class="copyright">
-                &copy; 2026 LuCent. All rights reserved.
+                <span data-lang-only="en">&copy; 2026 LuCent. All rights reserved.</span>
+                <span data-lang-only="ru">&copy; 2026 LuCent. Разработал Siarhei Nikalaichyk.</span>
             </div>
         </div>
     </footer>

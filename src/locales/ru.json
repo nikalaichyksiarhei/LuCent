@@ -1,8 +1,16 @@
 {
+  "meta": {
+    "homeTitle": "LuCent — Быстрый трекер расходов",
+    "privacyTitle": "Политика конфиденциальности — LuCent",
+    "termsTitle": "Условия использования — LuCent",
+    "contactTitle": "Поддержка — LuCent"
+  },
   "nav": {
-    "features": "Возможности",
-    "contact": "Контакты",
-    "download": "Скачать"
+    "overview": "Обзор",
+    "privacy": "Приватность",
+    "support": "Поддержка",
+    "allApps": "Все приложения",
+    "switchLanguage": "Switch to English"
   },
   "footer": {
     "tagline": "Ваш помощник в личных финансах. Создан для приватности, скорости и простоты.",
@@ -11,6 +19,7 @@
     "terms": "Условия Использования",
     "support": "Поддержка",
     "contact": "Свяжитесь с нами",
+    "allApps": "Все приложения",
     "rights": "Разработал Siarhei Nikalaichyk."
   },
   "hero": {
@@ -47,7 +56,7 @@
     "how_to_html": "<h3 style=\"color: white; margin-bottom: 15px;\">📬 КАК СВЯЗАТЬСЯ</h3><p>По всем вопросам пишите нам напрямую на email:</p><a href=\"mailto:nikalaichyksiarhei{'@'}gmail.com\" style=\"font-size: 1.2rem; font-weight: 700; color: var(--primary); display: inline-block; margin: 10px 0;\">👉 nikalaichyksiarhei{'@'}gmail.com</a><p style=\"font-size: 0.9rem; opacity: 0.7;\">Мы стараемся отвечать на все письма в течение 24–48 часов.</p>",
     "bug_html": "<h3 style=\"color: white; margin-bottom: 15px;\">🐛 СООБЩИТЬ ОБ ОШИБКЕ</h3><p>Если приложение вылетает или работает некорректно, пожалуйста, укажите следующие детали в письме. Это поможет нам быстрее исправить проблему:</p><ul style=\"margin-left: 20px; color: var(--text-secondary); margin-top: 15px; line-height: 1.8;\"><li><strong>Модель устройства:</strong> (например, iPhone 15 Pro)</li><li><strong>Версия iOS:</strong> (например, iOS 18.2)</li><li><strong>Версия приложения:</strong> (можно найти в Настройки > О приложении)</li><li><strong>Описание:</strong> Что произошло? Что вы делали непосредственно перед возникновением ошибки?</li><li><strong>Скриншоты/Видео:</strong> (Необязательно, но очень помогает)</li></ul>",
     "subs_html": "<h3 style=\"color: white; margin-bottom: 15px;\">💳 ПОДПИСКИ И ПОКУПКИ</h3><p>Возникли проблемы с LuCent Premium?</p><ul style=\"list-style: none; padding-left: 0; margin-top: 15px;\"><li style=\"margin-bottom: 15px;\"><strong style=\"color: #fff;\">Восстановить покупку:</strong><br>Если вы купили подписку, но приложение ее не видит, зайдите в Настройки внутри приложения и нажмите «Восстановить покупки».</li><li style=\"margin-bottom: 15px;\"><strong style=\"color: #fff;\">Возвраты:</strong><br>Разработчики не могут оформлять возвраты напрямую. Все транзакции обрабатывает Apple. Для запроса возврата посетите <a href=\"https://reportaproblem.apple.com\" target=\"_blank\" style=\"color: var(--primary);\">reportaproblem.apple.com</a>.</li><li><strong style=\"color: #fff;\">Отмена подписки:</strong><br>Вы можете управлять подпиской в Настройках iPhone > Apple ID > Подписки.</li></ul>",
-    "privacy_html": "<h3 style=\"color: white; margin-bottom: 15px;\">🔒 ПРИВАТНОСТЬ И ДАННЫЕ</h3><p>Ваши финансовые данные надежно хранятся в Supabase. Мы не продаем ваши данные.</p><ul style=\"list-style: none; padding-left: 0; margin-top: 15px;\"><li style=\"margin-bottom: 15px;\"><strong style=\"color: #fff;\">Политика конфиденциальности:</strong> <a href=\"#/privacy\" style=\"color: var(--primary);\">Читать полную версию здесь.</a></li><li><strong style=\"color: #fff;\">Удалить аккаунт:</strong><br>Если вы хотите удалить аккаунт и все данные, вы можете сделать это в приложении (Настройки > Аккаунт > Удалить аккаунт). Или напишите нам с темой «Удалить аккаунт».</li></ul>",
+    "privacy_html": "<h3 style=\"color: white; margin-bottom: 15px;\">🔒 ПРИВАТНОСТЬ И ДАННЫЕ</h3><p>Ваши финансовые данные надежно хранятся в Supabase. Мы не продаем ваши данные.</p><ul style=\"list-style: none; padding-left: 0; margin-top: 15px;\"><li style=\"margin-bottom: 15px;\"><strong style=\"color: #fff;\">Политика конфиденциальности:</strong> <a href=\"/LuCent/privacy\" style=\"color: var(--primary);\">Читать полную версию здесь.</a></li><li><strong style=\"color: #fff;\">Удалить аккаунт:</strong><br>Если вы хотите удалить аккаунт и все данные, вы можете сделать это в приложении (Настройки > Аккаунт > Удалить аккаунт). Или напишите нам с темой «Удалить аккаунт».</li></ul>",
     "features_html": "<h3 style=\"color: white; margin-bottom: 15px;\">💡 ИДЕИ И ПРЕДЛОЖЕНИЯ</h3><p>Вам не хватает какой-то функции? Хотите видеть новый виджет или тему? <br>Мы строим LuCent для вас, поэтому ваш фидбек для нас бесценен. Напишите, что бы вы хотели улучшить!</p>"
   }
 }

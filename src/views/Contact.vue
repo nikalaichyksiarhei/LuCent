@@ -5,7 +5,7 @@ const { t } = useI18n()
 
 <template>
     <div class="container">
-        <div class="text-content" style="max-width: 800px; margin: 120px auto 60px;">
+        <div class="text-content" style="max-width: 800px; margin: 56px auto 60px;">
             <div v-html="t('contact.intro_html')"></div>
 
             <div style="margin-bottom: 50px;" v-html="t('contact.how_to_html')"></div>
